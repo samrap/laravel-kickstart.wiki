@@ -1,5 +1,3 @@
-# Blade Wrapper
-
 A base Blade wrapper located in `resources/views/layouts/base.blade.php` is intended to be the base layout that all your views extend. It contains the links to your main compiled CSS and JavaScript files and defines default sections to extend.
 
 To use this wrapper, simply add an `@extends` Blade directive to your template file(s):
