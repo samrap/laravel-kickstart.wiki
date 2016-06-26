@@ -1,6 +1,6 @@
 Laravel Kickstart requires the [`filp/whoops`](https://github.com/filp/whoops) error handler by default, however one manual step is required to utilize it.
 
-Head over to `app/Exceptions/Handler.php and replace:
+Head over to `app/Exceptions/Handler.php` and replace:
 
 `use Illuminate\Foundation\Exceptions\Handler as ExceptionHandler;`
 
