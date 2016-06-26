@@ -1,0 +1,11 @@
+Laravel Kickstart requires the `filp/whoops` error handler by default, however one manual step is required to utilize it.
+
+Head over to `app/Exceptions/Handler.php and replace:
+
+`use Illuminate\Foundation\Exceptions\Handler as ExceptionHandler;`
+
+with:
+
+`use Samrap\Kickstart\Exceptions\Handler as ExceptionHandler;`
+
+Now, every time an error is thrown while in debug mode, the Whoops handler will be used to provide beautiful error reporting. And not to worry, while not in production mode, the Whoops handler will never be used. 
