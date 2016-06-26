@@ -8,4 +8,4 @@ with:
 
 `use Samrap\Kickstart\Exceptions\Handler as ExceptionHandler;`
 
-Now, every time an error is thrown while in debug mode, the Whoops handler will be used to provide beautiful error reporting. And not to worry, while not in production mode, the Whoops handler will never be used. 
+Now, every time an error is thrown while in debug mode, the Whoops handler will be used to provide beautiful error reporting. And not to worry, the Whoops handler will never be used in production mode. 
