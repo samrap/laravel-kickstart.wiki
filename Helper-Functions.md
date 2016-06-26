@@ -8,4 +8,4 @@ In order for these functions to be loaded into your application, head over to th
 ]
 ```
 
-You can now call the functions defined in this helpers file anywhere in your project! Note: you may need to run `composer dump-autoload` to regenerate the autoload file.
+You can now call the functions defined in this helpers file anywhere in your project! *Note:* you may need to run `composer dump-autoload` to regenerate the autoload file.
