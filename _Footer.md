@@ -1,1 +1,1 @@
-Developed by [@thesamrapaport](https://twitter.com/thesamrapaport)
+Developed by ![](http://www.aljazeera.com/mrItems/Assets/Images/NewArticle/twitter.png) [@thesamrapaport](https://twitter.com/thesamrapaport)
