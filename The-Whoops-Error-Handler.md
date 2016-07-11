@@ -2,10 +2,14 @@ Laravel Kickstart requires the [`filp/whoops`](https://github.com/filp/whoops) e
 
 Head over to `app/Exceptions/Handler.php` and replace:
 
-`use Illuminate\Foundation\Exceptions\Handler as ExceptionHandler;`
+```php
+use Illuminate\Foundation\Exceptions\Handler as ExceptionHandler;
+```
 
 with:
 
-`use Samrap\Kickstart\Exceptions\Handler as ExceptionHandler;`
+```php
+use Samrap\Kickstart\Exceptions\Handler as ExceptionHandler;
+```
 
 Now, every time an error is thrown while in debug mode, the Whoops handler will be used to provide beautiful error reporting. And not to worry, the Whoops handler will never be used in production mode. 
