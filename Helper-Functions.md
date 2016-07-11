@@ -2,7 +2,7 @@ Laravel includes a variety of "helper" PHP functions that allow you to perform b
 
 In order for these functions to be loaded into your application, head over to the project's `composer.json` file and add the following lines inside the `autoload` object:
 
-```
+```php
 "files": [
     "app/Support/helpers.php"
 ]
